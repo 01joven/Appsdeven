@@ -1,0 +1,23 @@
+# React DummyJSON Shop# React DummyJSON Shop
+
+
+1. Install deps:
+
+
+```
+npm install
+```
+
+
+2. Initialize Tailwind (already configured). Start dev server:
+
+
+```
+npm start
+```
+
+
+This project demonstrates useState, useEffect, props, component breakdown, Tailwind styling, search + filters, and product details using DummyJSON API.
+
+
+Deploy to Vercel: connect the repo and set build com
